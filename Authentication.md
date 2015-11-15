@@ -1,5 +1,5 @@
 * LDAP based security: application.yml:
-`       ldap:`
+       `ldap:`
        `contextSource:`
        `url: ldap://172.17.0.3:389/`
        `userDn: cn=admin,dc=moserp,dc=org`
@@ -9,10 +9,10 @@
   * BaseDN="dc=moserp,dc=org" (LDAP_DOMAIN="moserp.org") 
   * Admin user "admin" (default) and password "Nosfols6" (=> userDn="cn=admin,dc=moserp,dc=org") 
   * groups (as a base for all groups / roles): 
-`       dn: ou=groups,dc=moserp,dc=org`
-       `objectclass: top`
-       `objectclass: organizationalUnit`
-       `ou: groups`
+     `dn: ou=groups,dc=moserp,dc=org`
+     `objectclass: top`
+     `objectclass: organizationalUnit`
+     `ou: groups`
    
   * users group: 
 `       dn: cn=users,ou=groups,dc=moserp,dc=org`
