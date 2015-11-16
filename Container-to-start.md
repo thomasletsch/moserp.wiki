@@ -3,6 +3,7 @@ MOs Erp consists of a collection of micro services. Each can be started in a doc
 ## Basic Services
 ### MONGO
 For a non-dev environment you should use an external path for the mongo data files!
+
     docker run --name mos_erp_mongo -P -d mongo:3.1
     MONGO_URL=`docker inspect --format='{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' mos_erp_mongo`:27017
     echo MONGO_URL: $MONGO_URL
@@ -10,6 +11,7 @@ For a non-dev environment you should use an external path for the mongo data fil
 ### Open LDAP
 For a non-dev environment you should use an external path for the ldap data files!
 Access the LDAP through: base DN="dc=moserp,dc=org", user DN="cn=admin,dc=moserp,dc=org", password="Nosfols6"
+
     docker run --name mos_erp_directory -P -e LDAP_ORGANISATION="Mos Erp" -e LDAP_DOMAIN="moserp.org" -e LDAP_ADMIN_PASSWORD="Nosfols6" -d osixia/openldap
     LDAP_URL=`docker inspect --format='{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' mos_erp_directory`:389
     echo LDAP_URL: $LDAP_URL
