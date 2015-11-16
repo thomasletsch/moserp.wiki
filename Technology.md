@@ -15,7 +15,7 @@ Eureka is used a service registry. This is currently under heavy development.
 Goal is to have a quite flexible configuration / registry combination like it is presented at https://dzone.com/articles/learning-spring-cloud.
 
 ### Deployment
-Docker support is on the way.
-Additionally you need the following docker containers running:
-  - springcloud/eureka
-  - springcloud/configserver
+Support for deployment as docker container. Others (boxfuse etc) can of course beused as well.
+
+### IDE Support
+To use these projects in an IDE you will need the https://projectlombok.org/. Full instructions can be found in the Lombok website. The sign that you need to do this is a lot of compiler errors to do with missing methods and fields.
