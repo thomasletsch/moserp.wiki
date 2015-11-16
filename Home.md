@@ -10,4 +10,13 @@ This flexibility will also enable the Mos Erp system to scale quite easily. Than
 The first collection to be tested is a plain inventory application. For another project I will use (and develop) a product management and sales / purchase module.
 
 ## Features
-See [Business Domain] for a description of the areas currently covered.
+See [[Business-Domain]] for a description of the areas currently covered.
+
+## Howtos
+To start the containers see [[Container to start]]
+
+## Security
+ * [[LDAP Configuration for Authentication]]
+
+## Architecture
+ * [[Technology]]
