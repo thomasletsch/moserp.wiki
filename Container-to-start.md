@@ -20,6 +20,7 @@ Access the LDAP through: base DN="dc=moserp,dc=org", user DN="cn=admin,dc=moserp
 #### Eureka Service Registry
 Derived from https://github.com/spring-cloud-samples/eureka. Changed JVM memory footprint to 256M.
 The service registry runs on the local network to make it easy to be accessed from the outside.
+
     docker run --name mos_erp_service_registry -P --net=host -e SPRING_PROFILES_ACTIVE="docker" -d moserp/eureka-server
     #EUREKA_URL=`docker inspect --format='{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' mos_erp_service_registry`:8761
     EUREKA_URL=`hostname`:8761
@@ -27,9 +28,11 @@ The service registry runs on the local network to make it easy to be accessed fr
 
 ### Spring Cloud Config Server
 Currently not used very much. Points the the https://github.com/thomasletsch/moserp_config_repo.
+
     docker run --name mos_erp_config_service -P --net=host -e EUREKA_URL=${EUREKA_URL} -e SPRING_PROFILES_ACTIVE="docker" -d moserp/config-server
 
 ## Mos Erp Services
+
     docker run --name mos_erp_environment -P --net=host -e EUREKA_URL=${EUREKA_URL} -e SPRING_PROFILES_ACTIVE="docker" -d moserp/environment
     docker run --name mos_erp_facility -P --net=host -e EUREKA_URL=${EUREKA_URL} -e SPRING_PROFILES_ACTIVE="docker" -d moserp/facility
     docker run --name mos_erp_product -P --net=host -e EUREKA_URL=${EUREKA_URL} -e SPRING_PROFILES_ACTIVE="docker" -d moserp/product
