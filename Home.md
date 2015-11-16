@@ -8,3 +8,6 @@ This project is using modern technologies like Microservices and REST to build a
 This flexibility will also enable the Mos Erp system to scale quite easily. Thanks to the Netflix OSS stack this is now accessible to smaller projects as well.
 
 The first collection to be tested is a plain inventory application. For another project I will use (and develop) a product management and sales / purchase module.
+
+## Features
+See [Business Domain] for a description of the areas currently covered.
