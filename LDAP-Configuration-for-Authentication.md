@@ -3,7 +3,7 @@
        `contextSource:`  
        `url: ldap://172.17.0.3:389/`  
        `userDn: cn=admin,dc=moserp,dc=org`  
-       `password: Nosfols6`  
+       `password: Ldap!`  
    
 * Configure LDAP server with:   
   * BaseDN="dc=moserp,dc=org" (LDAP_DOMAIN="moserp.org")   
